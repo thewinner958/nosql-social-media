@@ -1,0 +1,4 @@
+select * from user_profiles where username='riftwalkr';
+select username, friend from friends where username='riftwalkr' allow filtering;
+select * from user_preferences where username='riftwalkr' allow filtering;
+select username, friend from friends where friend='cynosaur' allow filtering;
